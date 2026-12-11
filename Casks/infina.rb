@@ -1,6 +1,6 @@
 cask "infina" do
-  version "1.49.1"
-  sha256 "4db3fef57617db1945126c6790c44f6961605ab41782b2d257a7b5eecd32e5b9"
+  version "1.49.2"
+  sha256 "cc8ddc87142c9804414609f778323b07a4f58f4e0ffb41af54a31e8fb874bded"
 
   url "https://downloads.infina.so/v#{version}/mac/infina-desktop-#{version}-macos-universal.dmg"
   name "Infina"
